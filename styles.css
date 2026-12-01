@@ -968,6 +968,8 @@ section > .show-intro:first-child + .ep-section-head { margin-top: 24px; }
   transition: transform 220ms var(--aoq-ease);
 }
 .ep-modal__link-text:hover .ep-modal__link-arrow { transform: translate(2px, -2px); }
+/* Several links under one label, stacked */
+.ep-modal__link-stack { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0; }
 
 .ep-modal__related {
   display: grid;
