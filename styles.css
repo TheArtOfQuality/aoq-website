@@ -1,4 +1,4 @@
-/* UI kit specific styles — extends colors_and_type.css */
+/* UI kit specific styles - extends colors_and_type.css */
 
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
@@ -391,7 +391,7 @@ img { display: block; max-width: 100%; }
 .ep-card__img > div { width: 100%; height: 100%; transition: transform 600ms var(--aoq-ease); }
 .ep-card:hover .ep-card__img > div { transform: scale(1.04); }
 
-/* Show color overlay — fades in on card hover at 70%, "Quality in [theme]" centered */
+/* Show color overlay - fades in on card hover at 70%, "Quality in [theme]" centered */
 .ep-card__show-overlay {
   position: absolute;
   inset: 0;
@@ -710,7 +710,7 @@ section > .show-intro:first-child + .ep-section-head { margin-top: 24px; }
 .sb-divider-row__label { font-family: var(--aoq-serif); font-size: 24px; }
 .sb-divider-row__count { font-family: var(--aoq-sans); font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--aoq-stone); }
 
-/* === Team — long-form profile per member, alternating photo / text === */
+/* === Team - long-form profile per member, alternating photo / text === */
 .profiles-section { padding-top: 64px; }
 .profiles { display: flex; flex-direction: column; gap: 128px; }
 .profile { display: grid; grid-template-columns: minmax(280px, 480px) 1fr; gap: 80px; align-items: start; }
@@ -793,7 +793,7 @@ section > .show-intro:first-child + .ep-section-head { margin-top: 24px; }
 .ep-modal__plat-label { font-family: var(--aoq-sans); font-size: 10px; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: var(--aoq-ash); margin-right: 4px; }
 .ep-modal__plat { font-family: var(--aoq-sans); font-size: 13px; color: var(--aoq-ink); text-decoration: none; cursor: pointer; padding-bottom: 2px; border-bottom: 1px solid var(--aoq-ink); }
 
-/* Spotify / YouTube embed wrapper — sits in place of the mock player. */
+/* Spotify / YouTube embed wrapper - sits in place of the mock player. */
 .ep-modal__embed {
   margin: 22px 0 28px;
   border-radius: 12px;
@@ -809,7 +809,7 @@ section > .show-intro:first-child + .ep-section-head { margin-top: 24px; }
 }
 .ep-modal__embed--spotify iframe {
   width: 100%;
-  /* 352px is Spotify's tall embed — surfaces the video player when one
+  /* 352px is Spotify's tall embed - surfaces the video player when one
      exists for the episode (audio-only podcasts simply show artwork). */
   height: 352px;
   border-radius: 12px;
@@ -1060,9 +1060,9 @@ section > .show-intro:first-child + .ep-section-head { margin-top: 24px; }
 /* ============================================================
    TWEAK OVERRIDES
    Three expressive controls set data-attrs on <html>:
-     [data-atmosphere]  paper | cream | ink     — palette
-     [data-voice]       literary | modernist | newsprint — type pairing
-     [data-pace]        brisk | considered | stately — rhythm
+     [data-atmosphere]  paper | cream | ink     - palette
+     [data-voice]       literary | modernist | newsprint - type pairing
+     [data-pace]        brisk | considered | stately - rhythm
    ============================================================ */
 
 /* ---------- Atmosphere ---------- */
@@ -1093,7 +1093,7 @@ html[data-atmosphere="ink"] {
   --aoq-nav-border: rgba(244,241,234,0.08);
 }
 
-/* Ink mode — small remediations where rules referenced hard-coded paper hues. */
+/* Ink mode - small remediations where rules referenced hard-coded paper hues. */
 html[data-atmosphere="ink"] .hero__bg img { filter: grayscale(0.65) contrast(0.95) brightness(0.55); }
 html[data-atmosphere="ink"] .hero__bg::after {
   background: linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.25) 35%, rgba(0,0,0,0.85) 100%);
@@ -1116,7 +1116,7 @@ html[data-atmosphere="ink"] .section--cream { background: var(--aoq-cream); }
 
 html[data-atmosphere="ink"] .community__enso { filter: invert(1); opacity: 0.04; }
 
-/* Episode modal panel — keep contrast in dark mode. */
+/* Episode modal panel - keep contrast in dark mode. */
 html[data-atmosphere="ink"] .ep-modal__panel { background: var(--aoq-cream); }
 html[data-atmosphere="ink"] .ep-modal__play { background: var(--aoq-ink); color: var(--aoq-paper); border-color: var(--aoq-ink); }
 html[data-atmosphere="ink"] .ep-modal__play:hover { background: transparent; color: var(--aoq-ink); }
@@ -1136,7 +1136,7 @@ html[data-atmosphere="ink"] .sb-featured:hover { background: #1f1d1a; }
 html[data-atmosphere="ink"] .sb-card { background: var(--aoq-cream); border-color: var(--aoq-bone); }
 html[data-atmosphere="ink"] .sb-card:hover { background: #1f1d1a; }
 
-/* User's inline overrides on home — keep them feel-correct in each atmosphere */
+/* User's inline overrides on home - keep them feel-correct in each atmosphere */
 html[data-atmosphere="cream"] .section--cream[style] { background-color: var(--aoq-cream) !important; }
 html[data-atmosphere="cream"] .quote-strip.section--cream[style] { background-color: var(--aoq-cream) !important; }
 html[data-atmosphere="ink"]   .section--cream[style] { background-color: var(--aoq-cream) !important; }
@@ -1153,7 +1153,7 @@ html[data-voice="modernist"] {
   --aoq-sans:  "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --aoq-track-tight: -0.015em;
 }
-/* Playfair runs visually large at the same px size — pull display headings back. */
+/* Playfair runs visually large at the same px size - pull display headings back. */
 html[data-voice="modernist"] .hero__title,
 html[data-voice="modernist"] .page-head__title { letter-spacing: -0.022em; }
 html[data-voice="modernist"] .s-head__title,
@@ -1165,7 +1165,7 @@ html[data-voice="newsprint"] {
   --aoq-sans:  "Source Sans 3", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   --aoq-track-tight: -0.005em;
 }
-/* Caslon is condensed — lift body line-height a hair for readability. */
+/* Caslon is condensed - lift body line-height a hair for readability. */
 html[data-voice="newsprint"] { --aoq-lh-body: 1.65; }
 html[data-voice="newsprint"] .hero__title,
 html[data-voice="newsprint"] .page-head__title,
@@ -1210,7 +1210,7 @@ html[data-pace="stately"] .s-head__title { font-size: clamp(36px, 4.2vw, 56px); 
    Static-site additions (no build step / no React)
    ============================================================ */
 
-/* Nav "Episodes" dropdown — pure CSS hover, no JS required. */
+/* Nav "Episodes" dropdown - pure CSS hover, no JS required. */
 .nav__menu:hover .nav__dropdown,
 .nav__menu:focus-within .nav__dropdown {
   opacity: 1;
@@ -1229,7 +1229,7 @@ html[data-pace="stately"] .s-head__title { font-size: clamp(36px, 4.2vw, 56px); 
 .tone-img img { width: 100%; height: 100%; object-fit: cover; display: block; position: relative; }
 
 /* Grayscale-by-default applies to real photos only (episode covers/cards,
-   host portraits) — never to show cover artwork, which is pre-designed
+   host portraits) - never to show cover artwork, which is pre-designed
    graphics with their own baked-in color, logo, and text. */
 .ep-card__img .tone-img img {
   filter: grayscale(1) contrast(1.05);

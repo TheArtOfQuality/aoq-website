@@ -1,5 +1,5 @@
 /* ============================================================
-   The Art of Quality — Colors & Type
+   The Art of Quality - Colors & Type
    A monochrome, literary system. Cormorant for display,
    Inter for everything else. No accent colors.
    ============================================================ */
@@ -8,7 +8,7 @@
 
 :root {
   /* ---------- Color tokens ---------- */
-  /* Core monochrome palette — black & white with a warm-grey scale */
+  /* Core monochrome palette - black & white with a warm-grey scale */
   --aoq-ink:        #0A0A0A;   /* near-black for primary text */
   --aoq-ink-soft:   #1C1C1C;   /* surfaces (nav bar overlay base) */
   --aoq-graphite:   #2E2E2E;   /* body on light bg, hover dark */
@@ -38,7 +38,7 @@
   --aoq-serif: "Cormorant Garamond", "EB Garamond", Georgia, "Times New Roman", serif;
   --aoq-sans:  "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 
-  /* Tracking presets — Inter is the eyebrow workhorse */
+  /* Tracking presets - Inter is the eyebrow workhorse */
   --aoq-track-eyebrow: 0.22em;   /* tiny all-caps labels */
   --aoq-track-nav:     0.14em;   /* nav, buttons */
   --aoq-track-tight:   -0.01em;  /* display serif */
